@@ -1,0 +1,11 @@
+.dart_tool/
+.flutter-plugins*
+build/
+.venv/
+data/
+__pycache__/
+*.pyc
+.env
+build-log*.txt
+docs/BACKEND_TEST_RESULTS.txt
+docs/VALIDATION.md
